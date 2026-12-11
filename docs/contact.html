@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/sites.css">
+    <link rel="icon" href="images/favicon.ico">
+    <title>Contact</title>
+</head>
+
+
+<body>
+    <div class="wrapper">
+        <div id="contact-page">
+            <div class="main-nav">
+                <header>
+                    <img id="myLogo" src="images/myBookshelfLogo.png" alt="Books on a shelf">
+                </header>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="currentlyReading.html">Reading</a></li>
+                        <li><a href="reviews.html">Reviews</a></li>
+                        <li><a class="not-mobile" href="explore.html">Explore</a></li>
+                        <li><a class="not-mobile" href="about.html">About</a></li>
+                        <li><a class="not-mobile" href="store.html">Store</a></li>
+                        <li><a class="not-mobile" href="staff.html">Staff</a></li>
+                        <li><a class="not-mobile" href="testimonials.html">Testimonials</a></li>
+                        <li><a class="not-mobile" href="contact.html">Contact</a></li>
+
+                    </ul>
+                </nav>
+            </div>
+
+            <main>
+                <h1>Contact</h1>
+                <form action="#" method="GET">
+                    <label for="full-name">Full name:</label><br>
+                    <input type="text" id="full-name" name="full-name" placeholder="Jane Doe" required><br><br>
+                    <label for="email">Email:</label><br>
+                    <input type="text" id="email" name="email" placeholder="example@gmail.com"><br><br>
+
+                    <fieldset id="for-desktop">
+                        <legend>Reason:</legend>
+                        <input type="radio" id="question" name="reason" value="Question" required>
+                        <label for="question">Question</label><br>
+                        <input type="radio" id="recommendation" name="reason" value="Recommendation(s)" required>
+                        <label for="recommendation">Recommendation</label><br>
+                        <input type="radio" id="help" name="reason" value="Help" required>
+                        <label for="help">Help</label><br>
+                        <input type="radio" id="bookclub" name="reason" value="Join the bookclub" required>
+                        <label for="bookclub">Join book club</label><br><br>
+                    </fieldset>
+
+                    <section id="for-mobile">
+                        <label for="reason">Reason:</label><br>
+                        <select name="reason" id="reason" size="1">
+                            <option value="select">---select---</option>
+                            <option value="question">Question</option>
+                            <option value="recommendation">Recommendation</option>
+                            <option value="help">Help</option>
+                            <option value="bookclub">Join book club</option>
+                        </select><br><br>
+                    </section>
+
+                    <section id="for-desktop">
+                        <textarea name="message" id="message" rows="10" cols="50"
+                            placeholder="Write your message here"></textarea><br>
+                    </section>
+
+                    <section id="for-mobile">
+                        <textarea name="message" id="message" rows="10" cols="35"
+                            placeholder="Write your message here"></textarea><br>
+                    </section>
+
+                    <button type="submit">Submit</button>
+                </form>
+
+                <div id="elsewhere">
+                    <h3>You can also find me on:</h3>
+                    <ul>
+                        <li><a href="https://open.spotify.com/user/5p3j2cpuur6cr7by32zvdswde?si=c79be0b2f3a54ca3"
+                                target="_blank">Spotify</a></li>
+                        <li><a href="https://www.tumblr.com/simnty?source=share" target="_blank">Tumblr</a></li>
+                        <li><a href="https://pin.it/6ZwL00zpo" target="_blank">Pinterest</a></li>
+                        <li><a href="https://vsco.co/ffaicaa/gallery" target="_blank">Vsco</a></li>
+                    </ul>
+                </div>
+
+            </main>
+            <footer>
+                <nav class="footerNav">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="currentlyReading.html">Reading</a></li>
+                        <li><a href="reviews.html">Reviews</a></li>
+                        <li><a href="explore.html">Explore</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="store.html">Store</a></li>
+                        <li><a href="staff.html">Staff</a></li>
+                        <li><a class="not-mobile" href="testimonials.html">Testimonials</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+            </footer>
+
+        </div>
+
+    </div>
+</body>
+
+</html>

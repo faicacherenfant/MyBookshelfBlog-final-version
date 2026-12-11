@@ -1,0 +1,1066 @@
+:root {
+    --myIvory: #FFFDED;
+    --myDarkColor: #0D0106;
+    --myBlue: #1B5299;
+    --myBrown: #93827F;
+    --myFonts: Verdana, Arial, sans-serif;
+    --myBorder: 4px solid var(--myDarkColor);
+    --myDottedBorder: 3px dotted var(--myDarkColor);
+    --bookBorder: 3px solid var(--myDarkColor);
+    --blueHighlighter: rgb(27 82 153 / 0.3);
+    --whiteHighlighter: rgb(255 253 237 /0.7);
+    --darkHighlighter: rgb(13 1 6 /0.3);
+}
+
+body {
+    font-family: var(--myFonts);
+    background-color: var(--myBrown);
+    color: var(--myDarkColor);
+    margin: 0;
+}
+
+
+.main-nav {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    border-block-end: var(--myBorder);
+    background-color: var(--myIvory);
+    color: var(--myDarkColor);
+
+    #myLogo {
+        width: 7vw;
+        height: 7vw;
+    }
+
+    nav {
+        ul {
+            li {
+                display: inline;
+                list-style-image: none;
+
+                a {
+                    text-decoration: none;
+                    color: var(--myDarkColor);
+                    font-weight: bolder;
+                    font-variant: small-caps;
+                    padding-inline-end: 3vw;
+                }
+            }
+        }
+    }
+
+
+}
+
+#home-page {
+    #welcome {
+        margin-inline: 2vw;
+
+        img {
+            width: 35vw;
+            height: 23vw;
+            float: left;
+            margin-inline-end: 1vw;
+        }
+
+        p {
+            font-size: 1em;
+
+            a {
+                color: var(--myIvory);
+            }
+        }
+    }
+
+    #quoteBox {
+        margin-inline: 3vw;
+        margin-block: 10vw;
+        background: linear-gradient(var(--blueHighlighter), var(--whiteHighlighter));
+        border: var(--myBorder);
+        box-sizing: border-box;
+        color: var(--myDarkColor);
+
+        p {
+            padding-inline-start: 5px;
+        }
+
+        h2 {
+            text-align: center;
+            padding-inline-end: 2vw;
+        }
+
+        h3 {
+            font-style: italic;
+            padding-inline-start: 2vw;
+        }
+    }
+
+    #about-author {
+
+        img {
+            width: 27vw;
+            height: 37vw;
+            padding-inline: 2vw;
+            float: right;
+        }
+
+        h4 {
+            margin-inline: 2vw;
+        }
+
+        p {
+            font-size: 1em;
+            margin-inline: 2vw;
+            margin-block-end: 5vw;
+        }
+
+    }
+
+}
+
+#review-page {
+    .review {
+        span::before {
+            font-weight: bold;
+            content: "My review: ";
+        }
+    }
+}
+
+#explore-page {
+    main {
+        section {
+            div {
+                p {
+                    text-align: center;
+                    font-weight: bold;
+                }
+
+                dd {
+                    margin-block-end: 1vw;
+                }
+            }
+
+            #author-list {
+                dt::before {
+                    content: "➞";
+                }
+
+                dd::before {
+                    content: "↳";
+                }
+
+                dt::before {
+                    content: "➞";
+                }
+
+                dd::before {
+                    content: "↳";
+                }
+            }
+
+            #book-list {
+                dt::before {
+                    content: "➞";
+                }
+
+                dd::before {
+                    content: "↳";
+                }
+
+            }
+        }
+    }
+
+}
+
+#about-page {
+    main {
+
+        h1,
+        h2 {
+            text-align: center;
+        }
+
+        div {
+            margin-block-start: 3vw;
+            background-color: var(--whiteHighlighter);
+        }
+    }
+}
+
+#store-page {
+    main {
+        h1 {
+            text-align: center;
+        }
+
+        p {
+            text-align: center;
+        }
+
+        table {
+            margin-inline: auto;
+            border: var(--myBorder);
+            border-collapse: separate;
+
+            thead {
+                background-color: var(--blueHighlighter);
+            }
+
+            tbody {
+                background-color: var(--whiteHighlighter);
+            }
+
+            td {
+                padding-inline: 2vw;
+            }
+
+        }
+
+        span {
+            font-weight: bolder;
+            color: var(--myBlue);
+        }
+
+        .collection-name {
+            font-weight: bolder;
+            text-align: center;
+        }
+
+        .items {
+            font-weight: bold;
+        }
+
+        img {
+            padding-inline: 1vw;
+        }
+
+        .sold-out {
+            filter: blur(3px);
+        }
+
+        #reader-university-collection {
+
+            :last-child {
+                padding-block-end: 1vw;
+            }
+        }
+
+        button {
+            text-align: center;
+        }
+
+    }
+}
+
+#staff-page {
+    main {
+        h1 {
+            text-align: center;
+            margin-block-end: 2vw;
+        }
+
+        section {
+            display: grid;
+            grid-template-columns: repeat(2, auto);
+            grid-template-areas: "picture description";
+
+            img {
+                grid-area: picture;
+            }
+
+            .description {
+                grid-area: description;
+                margin-inline-start: 2vw;
+            }
+
+        }
+    }
+}
+
+#testimonials-page {
+    main {
+        h1 {
+            text-align: center;
+        }
+
+        section {
+            #my-video {
+                video {
+                    display: block;
+                    margin: auto;
+                    border: 4px solid var(--myDarkColor);
+                }
+
+                p {
+                    font-weight: bold;
+                    text-align: justify;
+                }
+            }
+        }
+    }
+}
+
+#contact-page {
+    main {
+        h1 {
+            text-align: center;
+        }
+
+        #elsewhere {
+            h3 {
+                text-align: center;
+            }
+
+            a {
+                color: var(--myBlue);
+                text-decoration: underline;
+                font-weight: bold;
+            }
+        }
+    }
+}
+
+
+footer {
+    text-align: center;
+
+    .image-sources {
+        p {
+            text-align: center;
+        }
+
+        ul {
+            font-size: 0.9em;
+            list-style-type: square;
+
+            li {
+                a {
+                    text-decoration: underline;
+                    color: var(--myBlue);
+
+                }
+            }
+        }
+    }
+
+    .footerNav {
+        li {
+            display: inline;
+            background-color: var(--blueHighlighter);
+            border: 2px solid var(--myDarkColor);
+            box-sizing: border-box;
+            border-radius: 8px;
+
+            a {
+                text-decoration: none;
+                color: var(--myDarkColor)
+            }
+        }
+    }
+}
+
+
+
+
+
+
+@media (max-width: 768px) {
+    .wrapper {
+        .main-nav {
+            .not-mobile {
+                display: none;
+            }
+        }
+
+        #currentlyReading-page {
+
+            #currentReads {
+
+                img {
+                    &:nth-of-type(odd) {
+                        float: left;
+                    }
+
+                    &:nth-of-type(even) {
+                        float: right;
+                    }
+                }
+
+                p {
+                    &:nth-of-type(odd) {
+                        span {
+                            background-color: var(--blueHighlighter);
+                        }
+
+                    }
+
+                    &:nth-of-type(even) {
+                        span {
+                            background-color: var(--whiteHighlighter);
+                        }
+                    }
+
+                    border-block-end: 2px solid var(--myIvory);
+                    padding-block-end: 2vw;
+                }
+
+                .book-picture {
+                    align-content: space-evenly;
+
+                }
+
+                .title-and-author {
+                    font-size: 1.1em;
+                    font-weight: bold;
+                }
+
+                .synopsis {
+                    margin-inline: 1vw;
+                    font-size: 1em;
+                }
+            }
+
+        }
+
+        .book-picture {
+            margin: 2vw;
+            width: 37vw;
+            height: auto;
+            border: var(--bookBorder);
+        }
+
+        #review-page {
+            .main-nav {
+                margin-block-end: 2vw;
+            }
+
+            main {
+                .title-and-author {
+                    display: inline;
+                    font-size: 1.2em;
+                }
+
+                div {
+                    margin-inline: 2vw;
+                    margin-block-start: 2vw;
+
+                    p {
+                        text-align: justify;
+                    }
+
+                    &:nth-of-type(odd) {
+                        img {
+                            float: left;
+                        }
+
+                        .title-and-author {
+                            background-color: var(--blueHighlighter);
+                        }
+
+                        .review {
+                            background-color: var(--blueHighlighter);
+                        }
+                    }
+
+                    &:nth-of-type(even) {
+                        img {
+                            float: right;
+                        }
+
+                        .title-and-author {
+                            background-color: var(--whiteHighlighter);
+                        }
+
+                        .review {
+                            background-color: var(--whiteHighlighter);
+                        }
+                    }
+
+                    border-block-end: 2px solid var(--myIvory);
+                    padding-block-end: 2vw;
+                }
+
+                .review {
+                    margin: 2vw;
+                    border: var(--myDottedBorder);
+                    box-sizing: border-box;
+                    padding: 2vw;
+
+                }
+
+            }
+
+        }
+
+        #explore-page {
+            main {
+                p {
+                    text-align: justify;
+                    margin: 8vw 4vw;
+                }
+
+                section {
+                    div {
+                        padding: 1vw;
+                        border: var(--myDottedBorder);
+                        box-sizing: border-box;
+                        box-shadow: 2vw 2vw 2vw var(--myDarkColor);
+
+                        p {
+                            text-align: center;
+                            font-size: 1.2em;
+                        }
+
+                    }
+
+                    #author-list {
+                        margin: 0 3vw 10vw;
+                        background: linear-gradient(var(--blueHighlighter), var(--whiteHighlighter));
+                    }
+
+                    #book-list {
+                        margin-inline: 3vw;
+                        background: linear-gradient(var(--whiteHighlighter), var(--blueHighlighter));
+
+                        dd {
+                            font-size: 0.8;
+                        }
+                    }
+                }
+            }
+
+        }
+
+        #about-page {
+
+            main {
+                grid-area: content;
+
+                div {
+                    margin-inline: 2vw;
+
+                    p {
+                        line-height: 2;
+                        padding-inline: 2vw;
+                        margin: 0 2vw 10vw;
+                        text-align: justify;
+                    }
+                }
+
+            }
+
+        }
+
+        #store-page {
+            main {
+                span {
+                    font-size: 1em;
+                }
+
+                table {
+                    font-size: 0.9em;
+                }
+
+                .collection {
+                    border: 3px solid var(--myDarkColor);
+                    margin-inline: 2vw;
+                    margin-block-end: 5vw;
+
+                    .collection-name {
+                        background-color: var(--whiteHighlighter);
+                        border-block-end: 3px solid var(--myDarkColor);
+                        font-size: 1.2em;
+                    }
+
+                    img {
+                        width: 25%;
+                    }
+                }
+
+                button {
+                    margin: 2vw;
+                    padding: 3vw;
+                    background-color: var(--whiteHighlighter);
+                    font-size: 1.1em;
+                }
+            }
+
+        }
+
+        #staff-page {
+            main {
+
+                #staff {
+                    section {
+                        margin-inline: 1.5vw;
+                        margin-block-end: 10vw;
+                        border: 2px double var(--myDarkColor);
+                        background-color: var(--whiteHighlighter);
+                        padding: 2vw;
+
+                        img {
+                            border: var(--myDottedBorder);
+                            width: 95%;
+                        }
+
+                        .description {
+                            font-size: 0.9em;
+
+                            a {
+                                color: var(--myBlue);
+                                font-weight: bold;
+                            }
+                        }
+                    }
+
+                }
+            }
+
+        }
+
+        #testimonials-page {
+            main {
+                section {
+                    #my-video {
+                        margin-block: 10vw;
+
+                        p {
+                            font-size: 0.9em;
+                            margin-inline: 4vw;
+                        }
+
+                        video {
+                            width: 75%;
+                            width: 160;
+                            height: 150;
+                        }
+                    }
+
+                    #testimonials {
+                        div {
+                            margin: 4vw;
+                            padding-inline: 2vw;
+                            border: 5px dashed var(--myDarkColor);
+
+                            &:nth-of-type(even) {
+                                background-color: var(--whiteHighlighter);
+
+                            }
+
+                            &:nth-of-type(odd) {
+                                background-color: var(--blueHighlighter);
+                            }
+
+                        }
+                    }
+                }
+            }
+
+        }
+
+        #contact-page {
+            main {
+                margin-inline: 2vw;
+
+                form {
+                    margin-block-start: 20vw;
+                    border: 3px solid var(--myDarkColor);
+                    padding: 3vw;
+                    background-color: var(--darkHighlighter);
+
+                    #for-desktop {
+                        display: none;
+                    }
+
+                    #for-mobile {
+                        display: contents;
+                    }
+
+                    textarea {
+                        margin-block-end: 3vw;
+                    }
+
+                    button {
+                        padding: 1vw;
+                        font-size: 1.3em;
+                        background-color: var(--myDarkColor);
+                        color: var(--myIvory);
+                    }
+                }
+
+                #elsewhere {
+                    padding-inline: 2vw;
+                    margin: 15vw 6vw;
+                    background-color: var(--whiteHighlighter);
+                    border: 3px dashed var(--myDarkColor);
+                    box-sizing: border-box;
+                    box-shadow: 3vw 3vw 3vw var(--myDarkColor);
+
+                    a {
+                        font-size: 1.3em;
+                    }
+                }
+            }
+        }
+
+    }
+}
+
+@media (min-width: 768px) {
+    .wrapper {
+
+        #home-page {
+            #about-author {
+                img {
+                    float: left;
+                    clear: left;
+                    width: 17vw;
+                    height: 23vw;
+                }
+            }
+
+            footer {
+                margin-block-start: 25vw;
+            }
+        }
+
+        #currentlyReading-page {
+
+            #currentReads {
+                display: grid;
+                grid-auto-flow: row;
+                gap: 2vw;
+                grid-template-columns: repeat(2, auto);
+                grid-template-areas:
+                    "book1 synopsis1"
+                    "book2 synopsis2"
+                    "book3 synopsis3";
+
+                img {
+                    width: 15vw;
+
+                    &:first-of-type {
+                        grid-area: book1;
+                    }
+
+                    &:nth-of-type(2) {
+                        grid-area: book2
+                    }
+
+                    &:last-of-type {
+                        grid-area: book3;
+                    }
+
+                }
+
+                p {
+                    margin-inline-end: 4vw;
+                    text-align: justify;
+
+                    &:first-of-type {
+                        grid-area: synopsis1;
+                    }
+
+                    &:nth-of-type(2) {
+                        grid-area: synopsis2;
+                    }
+
+                    &:last-of-type {
+                        grid-area: synopsis3;
+                    }
+                }
+
+                span {
+                    display: inline-block;
+                    background-color: var(--blueHighlighter);
+                    border-block-end: 2px solid var(--myIvory);
+                    padding-block-end: 0.5vw;
+                    margin-block-end: 1vw;
+                    font-size: 1.2em;
+                    font-weight: bold;
+
+                }
+            }
+
+        }
+
+        .book-picture {
+            padding: 1vw;
+        }
+
+        #review-page {
+
+            main {
+
+                div {
+                    border-block-end: 2px solid var(--myIvory);
+                    display: grid;
+                    grid-auto-flow: row;
+                    gap: 2vw;
+                    grid-template-columns: auto 1fr;
+                    grid-template-areas:
+                        "book title"
+                        "book synopsis"
+                        "review review";
+
+                    .book-picture {
+                        width: 17vw;
+                        height: auto;
+                        grid-area: book;
+                    }
+
+                    .title-and-author {
+                        display: inline;
+                        grid-area: title;
+                    }
+
+                    .synopsis {
+                        grid-area: synopsis;
+                        text-align: justify;
+                        margin-inline-end: 2vw;
+                    }
+
+                    .review {
+                        grid-area: review;
+                        border: 2px dashed var(--myDarkColor);
+                        margin-inline: 2vw;
+                        padding: 1vw;
+                        background: linear-gradient(var(--whiteHighlighter), var(--blueHighlighter));
+                    }
+
+                }
+
+            }
+
+        }
+
+        #explore-page {
+            main {
+                p {
+                    margin: 5vw 3vw;
+                    font-size: 1.2em;
+                }
+
+                section {
+                    display: flex;
+                    flex-direction: row;
+
+                    div {
+                        margin: 0 1vw 5vw;
+                        padding: 1vw;
+                        border: 4px solid var(--myDarkColor);
+                        box-sizing: border-box;
+                        border-radius: 50px;
+
+                        p {
+                            font-size: 1.7em;
+                        }
+
+                        dl {
+                            font-size: 1.2em;
+                        }
+
+                    }
+
+                    #author-list {
+                        background: radial-gradient(var(--whiteHighlighter), var(--blueHighlighter));
+                    }
+
+                    #book-list {
+                        background: radial-gradient(var(--blueHighlighter), var(--whiteHighlighter));
+                    }
+
+                }
+
+            }
+
+        }
+
+        #about-page {
+
+            main {
+
+                div {
+                    margin-inline: 1vw;
+
+                    p {
+                        font-size: 1.1em;
+                        line-height: 2.5;
+                        padding-inline: 2vw;
+                        margin-block-end: 6vw;
+                    }
+                }
+            }
+
+        }
+
+        #store-page {
+            main {
+                span {
+                    font-size: 1.5em;
+                }
+
+                table {
+                    font-size: 1.2em;
+                }
+
+                .collection {
+                    background-color: var(--darkHighlighter);
+                    border: 6px double var(--myDarkColor);
+                    box-sizing: border-box;
+                    margin-inline: 3vw;
+                    margin-block-end: 2vw;
+
+                    .size,
+                    .price {
+                        color: var(--myIvory);
+                    }
+                }
+
+                .collection-name {
+                    font-size: 1.7em;
+                }
+
+                .items {
+                    text-align: left;
+                    font-size: 1.5em;
+                    padding: 0.5vw;
+                }
+
+                button {
+                    margin: 3vw;
+                    padding: 1vw;
+                    background-color: var(--myDarkColor);
+                    font-size: 1.5em;
+                    color: var(--myIvory);
+
+                }
+
+            }
+        }
+
+        #staff-page {
+            main {
+                #staff {
+                    section {
+                        margin-inline: 5vw;
+                        margin-block-end: 5vw;
+                        border: 5px inset var(--myIvory);
+                        background-color: var(--blueHighlighter);
+                        padding: 1vw;
+
+                        img {
+                            border: 4px solid var(--darkHighlighter);
+                        }
+
+                        .description {
+                            font-size: 1.2em;
+
+                            a {
+                                color: var(--myIvory);
+                                font-weight: bold;
+                            }
+                        }
+                    }
+
+                }
+            }
+
+        }
+
+        #testimonials-page {
+            main {
+                section {
+                    #my-video {
+                        margin-block: 5vw;
+
+                        video {
+                            width: 60%;
+                            height: auto;
+                        }
+
+                        p {
+                            margin-inline: 16vw;
+                        }
+                    }
+
+                    #testimonials {
+                        display: flex;
+                        flex-direction: row;
+
+                        div {
+                            border: 3px solid var(--myDarkColor);
+                            border-radius: 40px;
+                            margin: 1vw;
+                            padding: 1vw;
+
+                            &:nth-of-type(odd) {
+                                background: var(--darkHighlighter);
+
+                                h3 {
+                                    color: var(--myIvory);
+                                }
+                            }
+
+                            &:nth-of-type(even) {
+                                background: var(--whiteHighlighter);
+
+                                h3 {
+                                    color: var(--myBlue);
+                                }
+                            }
+
+                        }
+
+                    }
+                }
+            }
+        }
+
+        #contact-page {
+            main {
+                margin-inline: 3vw;
+
+                form {
+                    #for-desktop {
+                        display: contents;
+                    }
+
+                    #for-mobile {
+                        display: none;
+                    }
+
+                    background-color: var(--blueHighlighter);
+                    border: 3px solid var(--myIvory);
+                    padding: 1vw;
+                    font-size: 1.2em;
+
+                    button {
+                        margin-block-start: 2vw;
+                        padding: 0.8vw;
+                        font-size: 1.2em;
+                        background-color: var(--myIvory);
+
+                    }
+                }
+
+                #elsewhere {
+                    padding-inline: 1vw;
+                    background-color: var(--whiteHighlighter);
+                    border: 5px solid var(--myDarkColor);
+                    box-sizing: border-box;
+                    box-shadow: 1vw 1vw 1vw var(--blueHighlighter);
+                    margin: 4vw 5vw;
+
+                    a {
+                        font-size: 1em;
+                    }
+                }
+            }
+        }
+
+    }
+}
