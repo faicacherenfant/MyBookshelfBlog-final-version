@@ -308,8 +308,7 @@ body {
 #contact-page {
     main {
 
-        h1,
-        p {
+        h1,p {
             text-align: center;
         }
     }
