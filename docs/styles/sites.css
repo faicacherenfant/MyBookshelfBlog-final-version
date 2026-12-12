@@ -54,21 +54,23 @@ body {
 }
 
 #home-page {
-    #welcome {
-        margin-inline: 2vw;
+    main {
+        #welcome {
+            margin-inline: 2vw;
 
-        img {
-            width: 35vw;
-            height: 23vw;
-            float: left;
-            margin-inline-end: 1vw;
-        }
+            h1 {
+                text-align: center;
+            }
 
-        p {
-            font-size: 1em;
+            img {
+                width: 35vw;
+                height: 23vw;
+                float: left;
+                margin-inline-end: 1vw;
+            }
 
             a {
-                color: var(--myIvory);
+                 color: var(--myIvory);
             }
         }
     }
@@ -305,20 +307,10 @@ body {
 
 #contact-page {
     main {
-        h1 {
+
+        h1,
+        p {
             text-align: center;
-        }
-
-        #elsewhere {
-            h3 {
-                text-align: center;
-            }
-
-            a {
-                color: var(--myBlue);
-                text-decoration: underline;
-                font-weight: bold;
-            }
         }
     }
 }
@@ -372,6 +364,16 @@ footer {
         .main-nav {
             .not-mobile {
                 display: none;
+            }
+        }
+
+        #home-page {
+            main {
+                #welcome {
+                    p {
+                        font-size: 1em;
+                    }
+                }
             }
         }
 
@@ -666,7 +668,8 @@ footer {
                 margin-inline: 2vw;
 
                 form {
-                    margin-block-start: 20vw;
+                    margin-block-start: 5vw;
+                    margin-block-end: 50vw;
                     border: 3px solid var(--myDarkColor);
                     padding: 3vw;
                     background-color: var(--darkHighlighter);
@@ -690,19 +693,6 @@ footer {
                         color: var(--myIvory);
                     }
                 }
-
-                #elsewhere {
-                    padding-inline: 2vw;
-                    margin: 15vw 6vw;
-                    background-color: var(--whiteHighlighter);
-                    border: 3px dashed var(--myDarkColor);
-                    box-sizing: border-box;
-                    box-shadow: 3vw 3vw 3vw var(--myDarkColor);
-
-                    a {
-                        font-size: 1.3em;
-                    }
-                }
             }
         }
 
@@ -713,17 +703,21 @@ footer {
     .wrapper {
 
         #home-page {
-            #about-author {
-                img {
-                    float: left;
-                    clear: left;
-                    width: 17vw;
-                    height: 23vw;
+            main {
+                font-size: 1.1em;
+
+                #about-author {
+                    img {
+                        float: right;
+                        clear: right;
+                        width: 20%;
+                        height: auto;
+                    }
                 }
             }
 
             footer {
-                margin-block-start: 25vw;
+                margin-block-start: 30vw;
             }
         }
 
@@ -1024,6 +1018,10 @@ footer {
             main {
                 margin-inline: 3vw;
 
+                p {
+                    font-size: 1.2em;
+                }
+
                 form {
                     #for-desktop {
                         display: contents;
@@ -1044,19 +1042,6 @@ footer {
                         font-size: 1.2em;
                         background-color: var(--myIvory);
 
-                    }
-                }
-
-                #elsewhere {
-                    padding-inline: 1vw;
-                    background-color: var(--whiteHighlighter);
-                    border: 5px solid var(--myDarkColor);
-                    box-sizing: border-box;
-                    box-shadow: 1vw 1vw 1vw var(--blueHighlighter);
-                    margin: 4vw 5vw;
-
-                    a {
-                        font-size: 1em;
                     }
                 }
             }
