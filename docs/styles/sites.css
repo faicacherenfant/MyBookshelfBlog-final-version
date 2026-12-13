@@ -293,7 +293,6 @@ body {
                 video {
                     display: block;
                     margin: auto;
-                    border: 4px solid var(--myDarkColor);
                 }
 
                 p {
